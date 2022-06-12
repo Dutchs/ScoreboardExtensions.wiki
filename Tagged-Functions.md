@@ -20,4 +20,4 @@ To define these in a datapack add a new file in: `YourDataPack\data\scoreext\tag
     ]
 }
 ```
-This in turn will look for a function to run, located at the path/filename specified ie: `MyDataPack\data\mydata\functions\player_tick.mcfunction`
+This in turn will look for a function to run, located at the path/filename specified ie: `YourDataPack\data\mydata\functions\player_tick.mcfunction`
