@@ -8,6 +8,7 @@
 * `/se data random <min> <max>` - returns a random number, to be used with other commands.
 ## Action
 * `/se action <targets> dimteleport <dimension> <pos>` - teleport entities across dimensions.
+* `/se action <targets> dimteleportspawn` - teleport all matching target players to their spawnpoint, or worldspawn if none exists.
 * `/se action <targets> particle <type> [offset] [delta] [speed] [count] [forced]` - spawns particle(s) by a offset around the target entities.
 ## Misc
 * `/se hud score [visible]` - toggles scoreboard HUD, sets it explicitly when visible flag is supplied
