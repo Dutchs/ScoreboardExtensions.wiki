@@ -10,5 +10,12 @@
 * `/se action <targets> dimteleport <dimension> <pos>` - teleport entities across dimensions.
 * `/se action <targets> dimteleportspawn` - teleport all matching target players to their spawnpoint, or worldspawn if none exists.
 * `/se action <targets> particle <type> [offset] [delta] [speed] [count] [forced]` - spawns particle(s) by a offset around the target entities.
+* `/se action <targets> playerbossbar add <bossbar_id> <display_name>` - add _per player_ bossbar with id for matching players.
+* `/se action <targets> playerbossbar set <bossbar_id> (color|max|name|style|value|visible)` - set bossbar properties
+* `/se action <targets> playerbossbar remove <bossbar_id>` - remove bossbar
+* `/se action <targets> playerbossbar storescore value <bossbar_id> <objective>`
+* (replacement for `/execute store result bossbar <bossbar_id> value run scoreboard players get <target> <objective>` used for assigning a bossbar value from a player score)
+* `/se action <targets> playerbossbar storescore max <bossbar_id> <objective>`
+* (replacement for `/execute store result bossbar <bossbar_id> max run scoreboard players get <target> <objective>` used for assigning a bossbar max from a player score)
 ## Misc
 * `/se hud score [visible]` - toggles scoreboard HUD, sets it explicitly when visible flag is supplied
